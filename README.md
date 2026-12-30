@@ -2,6 +2,12 @@
 
 Aplikasi Streamlit untuk analisis churn nasabah bank, klasifikasi, dan pemantauan hasil oleh Management, CRM, serta Admin.
 
+## Dashboard web GitHub Pages
+
+Versi web tersedia di https://fx-cyber.github.io/bi-customer-churn-bank/ dan dapat dibuka langsung di browser. Versi ini menampilkan ringkasan model yang sudah dihitung dari project Python. Pilihan Management, CRM, dan Admin mengubah tampilan demo. Prediksi per nasabah, pengelolaan akun, dan pelatihan model tersedia pada aplikasi Python lengkap.
+
+Setelah melatih ulang model dan menjalankan `3_refresh.py`, perbarui `web_data.json` dengan `python buat_data_web.py` sebelum menerbitkan ulang halaman web. Impor CSV pada versi web hanya berlaku untuk tab browser yang sedang dibuka.
+
 ## Buka melalui GitHub Codespaces
 
 [Jalankan BI Customer Churn Bank](https://codespaces.new/FX-cyber/bi-customer-churn-bank?quickstart=1)
