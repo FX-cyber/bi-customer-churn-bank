@@ -2,6 +2,12 @@
 
 Aplikasi Streamlit untuk analisis churn nasabah bank, klasifikasi, dan pemantauan hasil oleh Management, CRM, serta Admin.
 
+## Buka melalui GitHub Codespaces
+
+[Jalankan BI Customer Churn Bank](https://codespaces.new/FX-cyber/bi-customer-churn-bank?quickstart=1)
+
+Masuk ke GitHub, lalu buat atau lanjutkan Codespace. Dependensi dipasang dan Streamlit dijalankan otomatis. Saat port 8501 tersedia, buka melalui pemberitahuan browser atau tab Ports. Pelatihan awal membutuhkan waktu. Codespaces menggunakan kuota akun GitHub dan setiap pengguna membuka lingkungan sendiri.
+
 ## Persiapan
 
 Jalankan dari folder project dengan Python 3.10 atau lebih baru.
